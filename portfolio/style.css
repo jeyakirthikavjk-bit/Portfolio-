@@ -1,0 +1,119 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  background: #121212;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  transition: background 0.3s ease;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #ff4081 !important;
+}
+
+.nav-link {
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1db954 !important;
+}
+
+/* Home Section */
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1db954, #ff4081);
+}
+
+.home h1 span {
+  color: #ff4081;
+  text-shadow: 0 0 10px #ff4081, 0 0 20px #ff4081;
+}
+
+.home .btn {
+  background: #ff4081;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(255,64,129,0.4);
+}
+
+.home .btn:hover {
+  background: #1db954;
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(29,185,84,0.6);
+}
+
+.home img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 5px solid white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff4081, 0 0 40px #1db954;
+}
+
+/* Sections */
+.about, .projects, .contact {
+  padding: 80px 20px;
+}
+
+.about h2, .projects h2, .contact h2 {
+  color: #ff4081;
+  margin-bottom: 30px;
+  text-shadow: 0 0 5px #ff4081;
+}
+
+.list-inline-item {
+  font-weight: bold;
+}
+
+/* Project Cards */
+.project-card, .card {
+  background: #9b5858;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.project-card:hover, .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255,64,129,0.5);
+}
+
+/* Buttons */
+.btn-warning {
+  background: #cbb8be;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+  background: #1db954;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: #4d2d2d;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  text-shadow: 0 0 5px #ff4081;
+}
